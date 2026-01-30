@@ -6,3 +6,5 @@ __pycache__/
 
 # Data files
 word_counts.pkl
+vocabulary_coverage.csv
+words_for_90_percent_coverage.csv
