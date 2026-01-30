@@ -1,0 +1,2 @@
+# No external packages required - tkinter is included with Python
+# Just run: python main.py
